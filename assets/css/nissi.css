@@ -1,0 +1,9 @@
+/* /nissi/ · videos de versículos de Nissi */
+.nissi-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: clamp(20px, 3vw, 36px); }
+.nissi-card { background: var(--navy); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; box-shadow: var(--glow); display: flex; flex-direction: column; }
+.nissi-card video { display: block; width: 100%; aspect-ratio: 9 / 16; height: auto; background: #000; object-fit: cover; }
+.nissi-body { padding: 18px 20px 22px; }
+.nissi-num { font-family: var(--mono); font-size: var(--t-sm); color: var(--lila-2); }
+.nissi-body h2 { font-size: var(--t-h3); margin-top: 6px; line-height: 1.2; }
+.nissi-ref { margin-top: 8px; color: var(--crema-2); font-size: var(--t-sm); }
+.nissi-dl { display: inline-block; margin-top: 12px; font-size: var(--t-sm); color: var(--lila); }
