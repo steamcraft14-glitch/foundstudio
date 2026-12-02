@@ -7,3 +7,16 @@
 .nissi-body h2 { font-size: var(--t-h3); margin-top: 6px; line-height: 1.2; }
 .nissi-ref { margin-top: 8px; color: var(--crema-2); font-size: var(--t-sm); }
 .nissi-dl { display: inline-block; margin-top: 12px; font-size: var(--t-sm); color: var(--lila); }
+.nissi-body h2 a { color: inherit; text-decoration: none; }
+.nissi-body h2 a:hover { color: var(--lila-2); }
+
+/* Página de un solo video (/nissi/01/ ...) */
+.nissi-solo .wrap { max-width: 460px; text-align: center; }
+.nissi-solo h1 { font-size: var(--t-h2, clamp(28px, 4vw, 44px)); margin-top: 8px; line-height: 1.15; }
+.nissi-solo > .wrap > .nissi-ref { font-size: var(--t-lead); margin-top: 10px; }
+.nissi-player { display: block; width: 100%; aspect-ratio: 9 / 16; height: auto; margin: 28px auto 0; background: #000; border-radius: 18px; border: 1px solid var(--line); box-shadow: var(--glow); object-fit: cover; }
+.nissi-otros { margin-top: 48px; text-align: left; }
+.nissi-otros h2 { font-size: var(--t-h3); margin-bottom: 12px; }
+.nissi-otros ul { list-style: none; padding: 0; margin: 0; }
+.nissi-otros li a { display: block; padding: 12px 0; border-top: 1px solid var(--line); color: var(--crema); text-decoration: none; }
+.nissi-otros li a:hover { color: var(--lila-2); }
